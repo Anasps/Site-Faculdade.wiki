@@ -1,5 +1,4 @@
 ### Release 01
-* [Planejamento de release](Por fazer)
 
 ### Sprints
 * **Sprint 01**
