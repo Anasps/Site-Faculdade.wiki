@@ -9,7 +9,7 @@
 
 **Local:** Anasps
 
-**Horário:** 14h - 18h
+**Hour:** 14h - 18h
 
 ## Backlog
 
