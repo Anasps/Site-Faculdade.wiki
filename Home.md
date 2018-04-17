@@ -5,7 +5,7 @@ Welcome to the refactoring project wiki of Faculdade Anasps website
 Scrum Master:
 * Carlos Simões (GitHub: [@Carlos-Simoes](https://github.com/Carlos-Simoes))
 
-# Equipe de desenvolvimento
+## Equipe de desenvolvimento
 
 | Nome |  Papel  |  E-mail  |   Github  |
 |:---:|:---:|:---:|:---:|
