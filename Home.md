@@ -5,7 +5,7 @@ Welcome to the refactoring project wiki of Faculdade Anasps website
 ### Scrum Master
 Carlos Simões (GitHub: [@Carlos-Simoes](https://github.com/Carlos-Simoes))
 
-## Software Engineer
+### Software Engineer
 Bruno Rodrigues Santos (GitHub: [@BRZangado](https://github.com/BRZangado))
 
 ### Team
