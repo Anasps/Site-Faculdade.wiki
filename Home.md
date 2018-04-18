@@ -6,7 +6,9 @@ Welcome to the refactoring project wiki of Faculdade Anasps website
 Carlos Simões (GitHub: [@Carlos-Simoes](https://github.com/Carlos-Simoes))
 
 ### Software Engineer
-Bruno Rodrigues Santos (GitHub: [@BRZangado](https://github.com/BRZangado))
+Bruno Rodrigues Santos 
+* GitHub: [@BRZangado](https://github.com/BRZangado)
+* Email : bruesmanbruesman@hotmail.com
 
 ### Team
 
