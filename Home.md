@@ -10,9 +10,11 @@ Bruno Rodrigues Santos
 * GitHub: [@BRZangado](https://github.com/BRZangado)
 * Email : bruesmanbruesman@hotmail.com
 
-### Team
-
-| Nome |  Papel  |  E-mail  |   Github  |
-|:---:|:---:|:---:|:---:|
-|Filipi Machado|WebDesigner - Front-End Developer|filipihacha@gmail.com|[@FLP2](https://github.com/FLP2)
-|Marcos Filipe|Designer|marcosdorneles.7@gmail.com|[@marcosfilipeD](https://github.com/marcosfilipeD)
+## Front-End Developer
+Filipi Machado
+* GitHub:[@FLP2](https://github.com/FLP2)
+* Email: filipihacha@gmail.com
+## Designer
+Marcos Filipe
+* GitHub: [@marcosfilipeD](https://github.com/marcosfilipeD)
+* Email: marcosdorneles.7@gmail.com
