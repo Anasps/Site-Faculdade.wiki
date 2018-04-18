@@ -10,11 +10,11 @@ Bruno Rodrigues Santos
 * GitHub: [@BRZangado](https://github.com/BRZangado)
 * Email : bruesmanbruesman@hotmail.com
 
-## Front-End Developer
+### WebDesigner - Front-End Developer
 Filipi Machado
 * GitHub:[@FLP2](https://github.com/FLP2)
 * Email: filipihacha@gmail.com
-## Designer
+### WebDesigner - Designer
 Marcos Filipe
 * GitHub: [@marcosfilipeD](https://github.com/marcosfilipeD)
 * Email: marcosdorneles.7@gmail.com
