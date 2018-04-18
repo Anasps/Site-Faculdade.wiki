@@ -18,4 +18,4 @@
 | ID | User Story | Story Points | Assignes  | Status |
 |:--:|:--------:|:---------:|:-------------:|:------:|
 |[#02](https://github.com/Anasps/Site-Faculdade/issues/2)|Eu como usuário, quero acesso à conteúdo, em diferentes páginas, pertinente às seguintes áreas: Curso Presencial, Curso EAD, Cursos Livre |3|Bruno, Filipi e Marcos|**Nova**|
-|[#01](https://github.com/Anasps/Site-Faculdade/issues/1)|Eu como usuário, quero que esteja disponível três opções: 1 - Cursos presenciais e 2 - Cursos EAD e 3 - Cursos Livres|1|Bruno|**Nova**|
+|[#01](https://github.com/Anasps/Site-Faculdade/issues/1)|Eu como usuário, quero que esteja disponível, na página inicial (Index) três opções: 1 - Cursos presenciais e 2 - Cursos EAD e 3 - Cursos Livres|1|Bruno|**Nova**|
