@@ -6,6 +6,7 @@
 ### Sprints
 * **Sprint 01**
   * [Planejamento](https://github.com/Anasps/Site-Faculdade/wiki/Sprint-01-Planning)
+  * [Resultado](https://github.com/Anasps/Site-Faculdade/wiki/Sprint-01-Results)
 * **Sprint 02**
   * [Planejamento](https://github.com/Anasps/Site-Faculdade/wiki/Sprint-02-Planning)
 * **Sprint 03**
