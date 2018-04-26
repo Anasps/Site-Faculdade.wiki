@@ -13,6 +13,11 @@
 
 **Hour:** 14h - 18h
 
+* Na index.html tivemos observações em Cursos Online e Ambiente Virtual, onde a nomeclatura Online não está sendo muito aceita e provavelmente será solicitado uma mudança futuramente. Quanto ao Ambiente Virtual, ficou combinado de realizar uma limpeza nos ícones, para ficar menos confuso aos alunos.
+* Em distancia.html foi aprovado implementar conteúdo referente aos cursos de graduação que estão para serem lançados.
+* No livres.html foi levantado somente a questão de mudar o vídeo.
+* Tivemos também a solicitação de mais páginas destinadas para: Nupress (onde ficará a revista eletrônic), Venda de livros, Notícias, Eventos.
+
 ## Backlog
 
 | ID | User Story | Story Points | Assignes  | Status |
