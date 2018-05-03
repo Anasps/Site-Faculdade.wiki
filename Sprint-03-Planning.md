@@ -17,6 +17,10 @@
 * Em distancia.html foi aprovado implementar conteúdo referente aos cursos de graduação que estão para serem lançados.
 * No livres.html foi levantado somente a questão de mudar o vídeo.
 * Tivemos também a solicitação de mais páginas destinadas para: Nupress (onde ficará a revista eletrônic), Venda de livros, Notícias, Eventos.
+* Troca de texto - Ambiente Virtual -> Espaço do Aluno
+* Adição de botão Espaço do Professor (Sophia Academico - Acesso do professor)
+* Troca de cores botões da index -> branco com opacidade
+* Adição ao submenu do espaço do aluno -> Secretaria (Sophia Acadêmico)
 
 ## Backlog
 
