@@ -17,7 +17,6 @@
 
 * Na index.html tivemos observações em Cursos Online, onde a nomeclatura Online não está sendo muito aceita e provavelmente será solicitado uma mudança futuramente.
 * Em distancia.html foi aprovado implementar conteúdo referente aos cursos de graduação que estão para serem lançados.
-* Tivemos também a solicitação de mais páginas destinadas para: Nupress (onde ficará a revista eletrônic), Venda de livros, Notícias, Eventos.
 * Troca de texto - Ambiente Virtual -> Espaço do Aluno
 * Adição de botão Espaço do Professor (Sophia Academico - Acesso do professor)
 * Troca de cores botões da index -> branco com opacidade
