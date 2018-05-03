@@ -24,6 +24,7 @@
 * Troca de cores botões da index -> branco com opacidade
 * Adição ao submenu do espaço do aluno -> Secretaria (Sophia Acadêmico)
 * Adiconar Cursos restantes em livres.html
+* Adicionar novos banner linkados ao cursos
 
 ## Backlog
 
