@@ -14,7 +14,7 @@ Bruno Rodrigues Santos
 Filipi Machado
 * GitHub:[@FLP2](https://github.com/FLP2)
 * Email: filipihacha@gmail.com
-### WebDesigner - Designer
+### WebDesigner
 Marcos Filipe
 * GitHub: [@marcosfilipeD](https://github.com/marcosfilipeD)
 * Email: marcosdorneles.7@gmail.com
