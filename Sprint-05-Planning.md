@@ -15,6 +15,7 @@
 
 # Tarefas
 * Migrar bancos de dados(Artigos - Nupress e Notícias)
+* Tivemos também a solicitação de mais páginas destinadas para: Nupress (onde ficará a revista eletrônic), Venda de livros, Notícias, Eventos.
 
 ## Backlog
 
