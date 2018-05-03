@@ -15,7 +15,7 @@
 
 ## Observações da Sprint anterior
 
-* Na index.html tivemos observações em Cursos Online e Ambiente Virtual, onde a nomeclatura Online não está sendo muito aceita e provavelmente será solicitado uma mudança futuramente. Quanto ao Ambiente Virtual, ficou combinado de realizar uma limpeza nos ícones, para ficar menos confuso aos alunos.
+* Na index.html tivemos observações em Cursos Online, onde a nomeclatura Online não está sendo muito aceita e provavelmente será solicitado uma mudança futuramente.
 * Em distancia.html foi aprovado implementar conteúdo referente aos cursos de graduação que estão para serem lançados.
 * No livres.html foi levantado somente a questão de mudar o vídeo.
 * Tivemos também a solicitação de mais páginas destinadas para: Nupress (onde ficará a revista eletrônic), Venda de livros, Notícias, Eventos.
