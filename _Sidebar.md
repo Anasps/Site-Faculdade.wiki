@@ -13,6 +13,8 @@
   * [Planejamento](https://github.com/Anasps/Site-Faculdade/wiki/Sprint-03-Planning)
 * **Sprint 04**
   * [Planejamento](https://github.com/Anasps/Site-Faculdade/wiki/Sprint-04-Planning)
+* **Sprint 05**
+  * [Planejamento](https://github.com/Anasps/Site-Faculdade/wiki/Sprint-05-Planning)
 
 
 
